@@ -64,8 +64,6 @@ python3 code/build_note.py        # docs/double-exposure-note.pdf, on a Mac
 
 Data: European Commission, Joint Research Centre, European Committee of the Regions and Eurostat, © European Union. Places on the map: © European Union - GISCO, 2024, postal code point dataset, Licence CC-BY-SA 4.0. Borders: Natural Earth.
 
-**Use of AI:** Claude, an AI model, helped with the analysis, the code and the texts. The author set the scope and the rules for data and sources.
-
 ## Licence
 
 Code and compiled tables: [MIT](LICENSE). The map, also inside the note, and `data/region_points.csv` are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the postal code points they come from. The sources keep their own terms, listed in [SOURCES.md](SOURCES.md).
