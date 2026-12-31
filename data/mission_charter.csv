@@ -1,0 +1,36 @@
+code,region,country,signed,level,name_on_the_list
+BG342,Sliven,BG,no,,
+BG415,Kyustendil,BG,no,,
+CY000,Kýpros,CY,yes,local,Aradippou; Athienou Municipality; Nicosia Municipality; Pafos Municipality
+EL411,"Lesvos, Limnos",EL,yes,local,Mytilene Municipality
+EL412,"Ikaria, Samos",EL,no,,
+EL413,Chios,EL,no,,
+EL421,"Kalymnos, Karpathos – Iroiki Nisos Kasos, Kos, Rodos",EL,yes,local,Chalki Island; Nisyros Island
+EL422,"Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros, Syros, Tinos",EL,no,,
+EL431,Irakleio,EL,yes,regional,Crete Region
+EL432,Lasithi,EL,yes,regional,Crete Region
+EL433,Rethymni,EL,yes,regional,Crete Region
+EL434,Chania,EL,yes,regional,Crete Region
+EL531,"Grevena, Kozani",EL,no,,
+EL532,Kastoria,EL,no,,
+EL533,Florina,EL,no,,
+EL651,"Argolida, Arkadia",EL,no,,
+EL653,"Lakonia, Messinia",EL,no,,
+ES242,Teruel,ES,yes,regional,Aragon
+ES413,León,ES,yes,regional,Castilla y León
+ES414,Palencia,ES,yes,regional,Castilla y León
+ES532,Mallorca,ES,yes,regional,Balearic Islands
+ES611,Almería,ES,yes,regional,Andalusia
+ES612,Cádiz,ES,yes,regional,Andalusia
+ES613,Córdoba,ES,yes,regional,Andalusia
+HR036,Istarska županija,HR,no,,
+HU231,Baranya,HU,no,,
+HU312,Heves,HU,yes,local,Gyöngyös City District Centre
+ITF43,Taranto,IT,yes,regional,Puglia Region
+ITG2H,Sud Sardegna,IT,yes,regional,Sardinia
+MT001,Malta,MT,yes,regional,Eastern Region; Port Region
+PT11A,Área Metropolitana do Porto,PT,yes,regional and local,CCDR Norte; Porto Municipality; Matosinhos; Valongo
+PT16I,Médio Tejo,PT,yes,regional,Médio Tejo Intermunicipal Community
+RO412,Gorj,RO,no,,
+SI034,Savinjska,SI,no,,
+SI035,Zasavska,SI,no,,
